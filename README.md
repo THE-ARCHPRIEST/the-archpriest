@@ -1,7 +1,7 @@
   <p align="center">  <a href="https://colormytree.me/2026/01M8VX6GSKKF2WQCA508F9KKGD#:~:text=sign%20my%20tree">colour my tree If you dare</a>
   <p align="center"> 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤ![](https://komarev.com/ghpvc/?username=THE-ARCHPRIEST&label=The+Moon+Children&style=flat&color=B36614) 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ   <p align="center">  ㅤㅤㅤㅤ![](https://komarev.com/ghpvc/?username=THE-ARCHPRIEST&label=The+Moon+Children&style=flat&color=B36614) 
    <p align="center">
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quintessential&size=25&pause=1000&color=F7B260&multiline=true&width=500&height=100&lines=Don't+think+me+rude%2C+but+I+have+been+following+you...+;For+I+know+of+a+way+to+return+you+;to+your+former+self." alt="Typing SVG" /></a>
 
